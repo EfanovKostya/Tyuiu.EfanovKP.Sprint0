@@ -9,4 +9,9 @@
   <Folder Name="/Task1/">
     <Project Path="Tyuiu.EfanovKP.Sprint0.Task1.V0/Tyuiu.EfanovKP.Sprint0.Task1.V0.vcxproj" Id="a50ddf43-6034-4600-be3d-ed967608e521" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.EfanovKP.Sprint0.Task2.V0/Tyuiu.EfanovKP.Sprint0.Task2.V0.vcxproj" Id="5c6c81a8-903f-49e3-bdb2-7189ae8ffa5f" />
+  </Folder>
+  <Project Path="Tyuiu.EfanovKP.Sprint0.Task2.V0.Lib/Tyuiu.EfanovKP.Sprint0.Task2.V0.Lib.vcxproj" Id="99b8267e-9312-4c1b-ad96-b534aaca8a01" />
+  <Project Path="Tyuiu.EfanovKP.Sprint0.Task2.V0.Test/Tyuiu.EfanovKP.Sprint0.Task2.V0.Test.vcxproj" />
 </Solution>
