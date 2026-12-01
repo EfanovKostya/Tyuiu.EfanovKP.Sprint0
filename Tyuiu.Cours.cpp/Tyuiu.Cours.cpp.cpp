@@ -42,7 +42,7 @@ class ISprint0Task4// не меняется
 	//Если Вы решаете один вариант, то в названии консольного приложения после Task0.(V0) не указываете. 
 {
 public:
-	virtual int Calculate(int a, int b, int c) = 0; // результат -0, функция любая
+	virtual int Calculate(int a, int b, int c, int d) = 0; // результат -0, функция любая
 };
 //
 class ISprint0Task5// не меняется
